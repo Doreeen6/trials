@@ -1,0 +1,22 @@
+  
+
+/* .sa{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+h1{
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+    padding: 20px;
+    font-size: 40px;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ } */
+  .palin{
+    align-items: center;
+    margin: 25%;
+  
+  }

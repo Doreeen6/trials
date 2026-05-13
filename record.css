@@ -1,0 +1,21 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: aliceblue;
+}
+.sonic{
+    padding: 3%;
+    border: 2px grey solid;
+    background-color: grey;
+    margin-left: 1%;
+    margin-top: 2%;
+}
+.name{
+    float: right;
+    margin-top: 10%;
+    padding-right: 62%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+h2{
+    color: blue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}

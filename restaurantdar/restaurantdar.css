@@ -1,0 +1,158 @@
+.main-header{
+    display: flex;
+    align-items: center;
+    background-color: antiquewhite;
+    border:2px orange solid;
+    
+    
+}
+
+.navbar{
+     display: flex;
+    
+    
+
+}
+.navbar li{
+ position: relative;
+ text-align: right;
+ list-style: none;
+}
+.navbar a{
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    
+
+}
+ a:hover{
+    color: orange;
+ }
+
+.logo{
+    margin-right: 10px;
+
+}
+.ret{
+    color:orange;
+}
+.type{
+    margin-left: 8%;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    font-weight: 200;
+    background-color: aliceblue;
+    
+}
+
+h1{
+    font-size: 24px;
+    color: black
+}
+.main-food{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+h2{
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+    padding: 20px;
+    font-size: 40px;
+    text-align: center;
+    margin: 20px;
+    color: white;
+    
+}
+h3{
+    text-align: center;
+    margin-top: 5%;
+}
+.container-1{
+    display: flex;
+}
+.container-1 {
+    border: 1px ccc solid;
+    padding: 5%;
+    justify-content: space-around;
+    
+}
+.box-1{
+    border: 3px;
+    flex:1;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px white;
+    padding-left: 5%;
+    padding-right: 1%;
+    border: 2px orange solid;
+    
+}
+.box-2{
+    border: 3px ;
+    flex: 1;
+    order: 1;
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px white;
+    padding-left: 5%;
+    padding-right: 1%;
+    border: 2px orange solid;
+    
+}
+.box-3{
+    border: 3px ;
+    flex: 1;
+    order: 3; 
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px white;
+    padding-left: 5%;
+    padding-right: 1%;
+    border: 2px orange solid;
+}
+h4{
+    text-align: center;
+}
+.claire{
+    display: flex;
+    align-items: center;
+     border: 2px black solid;
+     background-color: orange;
+     margin-top: 5%;
+     justify-content: space-between;
+    
+}
+h3{
+    color: black;
+    padding-left: 5%;
+}
+.so{
+    display: flex;
+    color: black;
+}
+ 
+.so li{
+    
+    list-style: none;
+}
+.so a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color:orange;
+}
+
+
+
+.main-footer{
+    color:black;
+    text-align: center;
+    background-color: orange;
+}
+
